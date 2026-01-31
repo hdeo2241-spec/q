@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Twaqi Hasan | Computer Specialist & Video Editor</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        --color-primary: #212428;
+        --color-secondary: #00d166;
+        --shadow-1: 10px 10px 19px #1c1e22, -10px -10px 19px #262a2e;
+        --shadow-2: inset 21px 21px 41px #181a1d, inset -21px -21px 41px #202225;
+      }
+      body {
+        font-family: 'Poppins', sans-serif;
+        background-color: var(--color-primary);
+        color: #c4cfde;
+        scroll-behavior: smooth;
+        margin: 0;
+      }
+      .font-montserrat {
+        font-family: 'Montserrat', sans-serif;
+      }
+      .inbio-card {
+        background: linear-gradient(145deg, #1e2125, #23272b);
+        box-shadow: var(--shadow-1);
+        border-radius: 20px;
+        transition: all 0.4s ease-in-out;
+      }
+      .inbio-card:hover {
+        background: linear-gradient(145deg, #23272b, #1e2125);
+        transform: translateY(-5px);
+      }
+      .inbio-btn-accent {
+        color: var(--color-secondary);
+        background: linear-gradient(145deg, #1e2125, #23272b);
+        box-shadow: var(--shadow-1);
+        border: none;
+      }
+      .inbio-btn-accent:hover {
+        background: var(--color-secondary);
+        color: #121415;
+        font-weight: bold;
+        transform: translateY(-3px);
+      }
+      .inner-shadow {
+        box-shadow: var(--shadow-2);
+      }
+      ::-webkit-scrollbar {
+        width: 6px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #212428;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #00d166;
+        border-radius: 10px;
+      }
+      .nav-link-active {
+        color: var(--color-secondary) !important;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "lucide-react": "https://esm.sh/lucide-react@^0.563.0",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "framer-motion": "https://esm.sh/framer-motion@^12.29.2"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-[#212428]">
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
